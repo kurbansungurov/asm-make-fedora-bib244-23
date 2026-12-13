@@ -1,0 +1,11 @@
+mkdir -p bin/trace-0
+gcc  -DTRACE=0 -std=c17 -O2 -g -Wall -Wextra -Wpedantic -MMD -MP -c src/main.c -o bin/trace-0/main.o
+as --64 -g src/invert.s -o bin/trace-0/invert.o
+gcc  bin/trace-0/main.o bin/trace-0/invert.o  -o bin/trace-0/ascii
+bin/trace-0/invert.o 2176 2026-12-13 14:04:37.649034920 +0000
+bin/trace-0/main.o 15296 2026-12-13 14:04:37.640038276 +0000
+gcc  -DTRACE=0 -std=c17 -O2 -g -Wall -Wextra -Wpedantic -MMD -MP -c src/main.c -o bin/trace-0/main.o
+gcc  bin/trace-0/main.o bin/trace-0/invert.o  -o bin/trace-0/ascii
+bin/trace-0/invert.o 2176 2026-12-13 14:04:37.649034920 +0000
+bin/trace-0/main.o 15560 2026-12-13 14:04:38.765618403 +0000
+PASS: main.o changed, invert.o preserved

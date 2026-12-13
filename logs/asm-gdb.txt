@@ -1,0 +1,42 @@
+Breakpoint 1 at 0x401012: file symmetry.s, line 17.
+Breakpoint 2 at 0x401031: file symmetry.s, line 28.
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <ima:enforcing>
+  <https://debuginfod.fedoraproject.org/>
+  <ima:ignore>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+
+Breakpoint 1, pair_step () at symmetry.s:17
+17	    mov eax, [r8]
+0x402000:	0x00000001	0xffffffff	0x00000007	0x80000000
+0x402010:	0x0000002a	0x0000002a	0x80000000	0x00000007
+0x402020:	0xffffffff	0x00000001
+r8             0x402000            4202496
+r9             0x402024            4202532
+ecx            0x5                 5
+edx            0x0                 0
+
+Breakpoint 1, pair_step () at symmetry.s:17
+17	    mov eax, [r8]
+r8             0x402004            4202500
+r9             0x402020            4202528
+ecx            0x4                 4
+edx            0x0                 0
+
+Breakpoint 2, ready () at symmetry.s:28
+28	    add dl, '0'
+0x402028:	1
+1
+[Inferior 1 (process 951) exited normally]
+
+Breakpoint 1, pair_step () at symmetry.s:17
+17	    mov eax, [r8]
+
+Breakpoint 2, ready () at symmetry.s:28
+28	    add dl, '0'
+0x402028:	0
+0
+[Inferior 1 (process 954) exited normally]

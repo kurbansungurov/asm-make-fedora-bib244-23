@@ -11,7 +11,7 @@
 
 ## Сборка на Fedora 45 x86_64
 
-Для сборки нужны пакеты `gcc`, `binutils` и `make`. Для сеансов отладки нужен `gdb`. При необходимости установите их командой `sudo dnf install gcc binutils make gdb`. Оба файла `.s` собираются GNU as 2.47 в синтаксисе Intel. Точные версии стенда приведены в [протоколе](logs/environment.txt).
+Для сборки нужны пакеты `gcc`, `binutils` и `make`. Для сеансов отладки нужен `gdb`. При необходимости установите их командой `sudo dnf install gcc binutils make gdb`. Оба файла `.s` собираются GNU as 2.47.20260726 (пакет binutils-2.47-1.fc45) в синтаксисе Intel. Точные версии стенда приведены в [протоколе](logs/environment.txt). Для приватного репозитория требуется доступ на чтение. При работе с ZIP распакуйте архив, откройте каталог с Makefile и начните с команды `make -j2`.
 
 ```sh
 git clone https://github.com/kurbansungurov/asm-make-fedora-bib244-23.git
